@@ -1,0 +1,12 @@
+.width{
+    width: 2.3rem;
+}
+body{
+    background-color:#0A0A0A ;
+}
+.active{
+    height: 35px;
+    background-color: #F36812;
+    color: white;
+    border-radius: 15px;
+}

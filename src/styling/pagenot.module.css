@@ -1,0 +1,33 @@
+.h{
+    font-weight: 900;
+    font-size: 150px;
+    color: #FC8E00;
+}
+.icon{
+    font-weight: 900;
+    font-size: 50px;
+    color: #FC8E00;
+}
+.p{
+    color:#9E9E9E ;
+    text-align: center;
+}
+.btn{
+    background-color:#F36812 ;
+    color: white;
+    border-radius: 40px;
+    width: 10rem;
+    height: 3.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.btn2{
+    background-color:transparent ;
+    color: white;
+    border-radius: 40px;
+    width: 10rem;
+    height: 3.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    margin-right: 1.5rem;
+}

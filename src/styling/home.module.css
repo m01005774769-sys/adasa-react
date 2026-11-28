@@ -1,0 +1,28 @@
+.span{
+    color:#FAAA20 ;
+}
+.p{
+    font-size: 0.9rem;
+    color: #A1A1A1;
+}
+.btn{
+    background-color:#F36812 ;
+    color: white;
+    border-radius: 40px;
+    width: 10rem;
+    height: 3.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    border: 1px solid #F36812;
+}
+.btn2{
+    background-color:transparent ;
+    color: white;
+    border-radius: 40px;
+    width: 10rem;
+    height: 3.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    margin-right: 1.5rem;
+    border: 1px solid white;
+}

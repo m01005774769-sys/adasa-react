@@ -1,0 +1,28 @@
+.btn{
+    background-color:#F36812 ;
+    color: white;
+    border-radius: 40px;
+    width: 8rem;
+    height: 2.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    border: 1px solid #F36812;
+}
+.nav{
+    background-color: #161616;
+}
+.p{
+    color: #A15A0B;
+}
+.text{
+    color:#A0A0A0;
+}
+.div{
+    border:1px solid #A0A0A0;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+}
+

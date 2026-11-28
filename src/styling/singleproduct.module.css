@@ -1,0 +1,33 @@
+.span{
+    top: 10px;
+    right: 10px;
+    background-color: #1D1A17;
+    border-radius: 20px;
+    padding: 6px;
+    color: white;
+}
+.div{
+    background-color:#161616 ;
+    /* height: 440px; */
+}
+.text{
+    color:#737373 ;
+    font-size: 13px;
+    margin-block:0 ;
+}
+.hr{
+    height: 1px;
+    width: 350px;
+    background-color: #1E1E1E;
+    margin-inline: 40px;
+    margin-top: 10px;
+    
+}
+.img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 17px;
+}
+
